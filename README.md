@@ -24,23 +24,6 @@ services/   → External API integrations (MealDB, Gemini)
 
 ---
 
-## 🚀 Key Differentiators
-
-### 🔎 Multi-Ingredient Search
-
-* **MealDB (Free):** Single-ingredient only (multi-ingredient requires premium).
-* **Our App:** Search with **multiple ingredients simultaneously**.
-
-### 🎥 Verified Links & Sources
-
-* **MealDB:** Often unclear or unreliable links.
-* **Our App:** **Direct YouTube links** and **original recipe sources**.
-
-### 🎨 Superior UI/UX
-
-* **MealDB:** Outdated and less user-friendly.
-* **Our App:** **Modern, clean, and responsive UI** powered by React + Tailwind.
-
 ---
 
 ## ✨ Features
@@ -117,6 +100,27 @@ npm start
 
 ---
 
+
+---
+
+## 🚀 Key Differentiators
+
+### 🔎 Multi-Ingredient Search
+
+* **MealDB (Free):** Single-ingredient only (multi-ingredient requires premium).
+* **Our App:** Search with **multiple ingredients simultaneously**.
+
+### 🎥 Verified Links & Sources
+
+* **MealDB:** Often unclear or unreliable links.
+* **Our App:** **Direct YouTube links** and **original recipe sources**.
+
+### 🎨 Superior UI/UX
+
+* **MealDB:** Outdated and less user-friendly.
+* **Our App:** **Modern, clean, and responsive UI** powered by React + Tailwind.
+
+---
 ## 📊 Advantages at a Glance
 
 | Feature                 | MealDB (Free)      | Our App                 |
