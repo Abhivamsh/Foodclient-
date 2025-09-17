@@ -1,70 +1,143 @@
-# Getting Started with Create React App
+# 🍽️ Food Recipe Finder — Full Stack Project
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An end-to-end recipe discovery platform built with a **React frontend** and a **Node.js/Express backend**, integrating with **TheMealDB API** and **Gemini API** to provide an enhanced user experience.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📌 Executive Summary
 
-### `npm start`
+The **Food Recipe Finder** application enables users to **search, filter, and explore recipes** with modern UI/UX and advanced backend support. Unlike standard APIs (e.g., free tier of **TheMealDB**), our system introduces **multi-ingredient search, reliable content links, and a superior user interface**, making it a significant improvement over existing solutions.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🏗️ Project Structure
 
-### `npm test`
+```
+client/     → React frontend (UI/UX, user interaction)
+server/     → Node.js/Express backend (API logic, integrations)
+services/   → External API integrations (MealDB, Gemini)
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+* **Client:** React + TailwindCSS for responsive, modern UI.
+* **Server:** Node.js/Express with modular services.
+* **Integrations:** TheMealDB + Gemini APIs.
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🚀 Key Differentiators
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 🔎 Multi-Ingredient Search
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+* **MealDB (Free):** Single-ingredient only (multi-ingredient requires premium).
+* **Our App:** Search with **multiple ingredients simultaneously**.
 
-### `npm run eject`
+### 🎥 Verified Links & Sources
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+* **MealDB:** Often unclear or unreliable links.
+* **Our App:** **Direct YouTube links** and **original recipe sources**.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 🎨 Superior UI/UX
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+* **MealDB:** Outdated and less user-friendly.
+* **Our App:** **Modern, clean, and responsive UI** powered by React + Tailwind.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## ✨ Features
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Frontend (React)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+* Responsive, mobile-friendly design.
+* Multi-ingredient recipe search.
+* Favorites management.
+* Curated YouTube and recipe sources.
+* Modular components for scalability.
+* Axios-based API integration.
 
-### Code Splitting
+### Backend (Node.js/Express)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+* RESTful API server.
+* Custom multi-ingredient recipe search logic.
+* Integrations with TheMealDB and Gemini APIs.
+* `.env` configuration for API keys.
+* CORS-enabled endpoints.
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## ⚙️ Setup & Installation
 
-### Making a Progressive Web App
+### 1. Clone the Repository
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+git clone <repo-url>
+cd <repo-folder>
+```
 
-### Advanced Configuration
+### 2. Install Dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+# Frontend
+cd client
+npm install
 
-### Deployment
+# Backend
+cd ../server
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### 3. Environment Variables (`server/.env`)
 
-### `npm run build` fails to minify
+```env
+GEMINI_API_KEY=your_gemini_api_key
+MEALDB_API_KEY=your_mealdb_api_key
+PORT=5000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### 4. Run the Application
+
+```bash
+# Backend
+cd server
+npm start  # or nodemon server.js
+
+# Frontend
+cd client
+npm start
+```
+
+---
+
+## 📡 API Endpoints
+
+* `GET /api/health` → Server health check
+* `GET /api/test` → Test endpoint
+* `GET /api/recipes?ingredients=chicken,rice` → Multi-ingredient recipe search
+* `GET /api/gemini/...` → Gemini API integration
+* `GET /api/mealdb/...` → MealDB API integration
+
+---
+
+## 📊 Advantages at a Glance
+
+| Feature                 | MealDB (Free)      | Our App                 |
+| ----------------------- | ------------------ | ----------------------- |
+| Multi-ingredient search | ❌ Premium-only     | ✅ Available             |
+| YouTube links           | ❌ Poor / unclear   | ✅ Curated, direct       |
+| Source links            | ❌ Often unreliable | ✅ Original sources      |
+| UI/UX                   | ❌ Outdated         | ✅ Modern, responsive    |
+| Extensibility           | Limited            | ✅ Gemini + custom logic |
+
+---
+
+## 📜 License
+
+Licensed under the **MIT License**.
+
+---
+
+## 🙌 Acknowledgments
+
+* [TheMealDB API](https://www.themealdb.com/)
+* [Gemini API](https://ai.google.dev/)
+* [React](https://reactjs.org/)
+* [Express](https://expressjs.com/)
